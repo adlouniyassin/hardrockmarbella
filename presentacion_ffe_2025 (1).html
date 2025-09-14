@@ -1,0 +1,121 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Presentación FF&E 2025</title>
+  <script src="https://cdn.jsdelivr.net/npm/chart.js"></script>
+  <style>
+    body { font-family: 'Aptos', sans-serif; margin: 0; padding: 0; background: #f4f4f9; color: #333; }
+    header { background: #2c3e50; color: #fff; padding: 20px; text-align: center; }
+    section { padding: 40px; max-width: 1200px; margin: auto; }
+    h2 { color: #2c3e50; margin-bottom: 20px; border-bottom: 2px solid #ddd; padding-bottom: 10px; }
+    table { width: 100%; border-collapse: collapse; margin: 20px 0; border-radius: 8px; overflow: hidden; }
+    th, td { border: 1px solid #ddd; padding: 12px; text-align: center; }
+    th { background: #2c3e50; color: #fff; }
+    tr:nth-child(even) { background: #f9f9f9; }
+    .highlight { background: #d1f0d1; font-weight: bold; }
+    .clickable { cursor: pointer; color: #2980b9; transition: 0.3s; }
+    .clickable:hover { background: #ecf0f1; }
+    .card { background: #fff; padding: 25px; margin: 20px 0; border-radius: 10px; box-shadow: 0 2px 10px rgba(0,0,0,0.1); }
+    footer { text-align: center; padding: 20px; background: #2c3e50; color: #fff; margin-top: 40px; }
+    p.custom-text { font-size: 1.1em; line-height: 1.6; }
+    canvas.small-chart { max-width: 250px; max-height: 250px; margin: 20px auto; display: block; }
+  </style>
+</head>
+<body>
+  <header>
+    <h1>Presentación FF&E 2025</h1>
+  </header>
+
+  <!-- Punto 1 -->
+  <section>
+    <h2> Resumen General FF&E 2025</h2>
+    <div class="card">
+      <p class="custom-text">A día de hoy, el total de FF&E aprobado asciende a 1.031.823 €, distribuido de la siguiente forma:<br>
+      • 54% corresponde a la propuesta inicial aprobada,<br>
+      • 38% a actuaciones extraordinarias no previstas pero necesarias,<br>
+      • 8% a partidas pendientes heredadas de 2024.<br>
+      La ejecución actual contabilizada es de 616.015 €, aunque esta cifra está en constante actualización, ya que varios proyectos están en fase de ejecución y pendientes de cierre/facturación.</p>
+
+      <table>
+        <tr><th>Año</th><th>Budget DEF</th><th>Real/Forecast</th><th>Budget Aprobado</th><th>Real FF&E</th></tr>
+        <tr><td>2022</td><td>5.582.643 €</td><td>5.358.801 €</td><td>92.989 €</td><td>60.726 €</td></tr>
+        <tr><td>2023</td><td>25.323.862 €</td><td>23.018.346 €</td><td>676.226 €</td><td>422.039 €</td></tr>
+        <tr><td>2024</td><td>29.415.126 €</td><td>27.213.346 €</td><td>1.330.193 €</td><td>884.468 €</td></tr>
+        <tr><td>2025</td><td>30.529.098 €</td><td>29.894.555 €</td><td>1.031.823 €</td><td>616.015 €</td></tr>
+      </table>
+      <canvas id="graficoP1" class="small-chart"></canvas>
+    </div>
+  </section>
+
+  <!-- Punto 2 -->
+  <section>
+    <h2> Ahorro General 2025</h2>
+    <div class="card">
+      <p class="custom-text">Gracias a una gestión eficiente y al control riguroso de precios en las distintas fases del proceso (negociación, compras, validación técnica y seguimiento), hemos conseguido generar un ahorro acumulado de más de 80.173 € en las partidas FF&E 2025.<br><br>
+      A continuación, compartimos el Top 5 de ahorros por partida, donde se refleja claramente el impacto positivo de esta gestión. Estos importes ya están disponibles.</p>
+
+      <table>
+        <tr><th>Proyecto</th><th>Ahorro Generado (€)</th></tr>
+        <tr class="clickable" onclick="alert('40.963 € = 51% del ahorro total')"><td>Reparación y sellado de tejados</td><td>40.963</td></tr>
+        <tr class="clickable" onclick="alert('8.792 € = 11% del ahorro total')"><td>Sombrillas Sun Society</td><td>8.792</td></tr>
+        <tr class="clickable" onclick="alert('7.620 € = 9% del ahorro total')"><td>Proyecto CCTV</td><td>7.620</td></tr>
+        <tr class="clickable" onclick="alert('4.146 € = 5% del ahorro total')"><td>Cabaña Rock Spa</td><td>4.146</td></tr>
+        <tr class="clickable" onclick="alert('2.294 € = 3% del ahorro total')"><td>Bolas Luz</td><td>2.294</td></tr>
+      </table>
+      <canvas id="graficoP2" class="small-chart"></canvas>
+    </div>
+  </section>
+
+  <!-- Punto 3 -->
+  <section>
+    <h2> Propuesta Extraordinaria</h2>
+    <div class="card">
+      <p class="custom-text">En el marco de la gestión de FF&E 2025, hemos identificado una serie de actuaciones no previstas inicialmente que consideramos prioritarias para reforzar aspectos esenciales del hotel: seguridad, prevención, salud operativa, eficiencia y experiencia del cliente.<br><br>
+      Se trata de proyectos que han surgido fruto del uso intensivo de nuestras instalaciones y de la evolución de las necesidades operativas. En algunos casos responden a incidencias detectadas por clientes en otros a requerimientos normativos o de seguridad y en otros a la puesta en valor de áreas estratégicas del hotel.<br><br>
+      Somos plenamente conscientes de la responsabilidad en la gestión de recursos y por ello planteamos únicamente aquellas actuaciones que, tras el análisis conjunto de Dirección y Compras, se consideran urgentes y de alto impacto en la calidad percibida y en la operativa del hotel.</p>
+
+      <table>
+        <tr><th>Proyecto</th><th>Importe (€)</th><th>Justificación destacada</th></tr>
+        <tr><td>Remodelación pasillos BOH acceso cliente</td><td>30.000 <span class="clickable" onclick="alert(p1)">(Ver detalles)</span></td><td>Zona crítica de paso visible para clientes: conecta habitaciones lejanas (con quejas frecuentes) con escaleras y ascensor directo a zonas comunes del hotel, como los Studios para eventos. Esencial en estética, prevención y satisfacción del huésped. Mejora percepción de calidad en zonas “no nobles”.</td></tr>
+        <tr><td>Mejora de baños Piscina</td><td>20.000 <span class="clickable" onclick="alert(p2)">(Ver detalles)</span></td><td>Zona de alto tránsito muy escondida y mal señalizada. La propuesta incluye tirar muro, crear escalones y dejar la rampa, junto con nueva señalización. Mejora accesibilidad, visibilidad y experiencia inmediata de cliente en una zona crítica del hotel.</td></tr>
+        <tr><td>Mobilario para eventos</td><td>20.000 <span class="clickable" onclick="alert(p3)">(Ver detalles)</span></td><td>Refuerzo estratégico para posicionar el hotel en MICE. El nuevo mobiliario (carros, fundas, sillas, mesas) eleva el nivel de servicio, operativa y presentación. Impulsa la competitividad del hotel para captar grandes eventos y elevar estándares del servicio en banquetes.</td></tr>
+        <tr><td>Sistema sonido y evacuación pasillos BOH</td><td>10.000 <span class="clickable" onclick="alert(p4)">(Ver detalles)</span></td><td>Instalación de megafonía adaptada al plan de autoprotección. Refuerza seguridad activa con evacuación, instrucciones claras y coordinación en situaciones críticas. Garantiza cumplimiento normativo y aumenta la confianza de clientes y auditores.</td></tr>
+        <tr><td>Zona fitness – mejora experiencia wellness</td><td>7.977,65 <span class="clickable" onclick="alert(p5)">(Ver detalles)</span></td><td>Renovación de equipamiento wellness con productos premium. Mejora la experiencia wellness en línea con tendencias del mercado. Refuerza la propuesta de valor y fideliza al segmento más exigente, mejorando la reputación en plataformas y satisfacción repetida.</td></tr>
+        <tr><td>Mobilario oficinas + equipamiento recepción</td><td>2.888,65 <span class="clickable" onclick="alert(p6)">(Ver detalles)</span></td><td>Renovación de mobiliario deteriorado y funcionalidad en recepción. La caja fuerte refuerza la seguridad para clientes que desean proteger pertenencias de valor. Mejora la percepción de profesionalidad, seguridad y confianza en la llegada.</td></tr>
+        <tr><td>Máquina de hielo profesional</td><td>8.165 <span class="clickable" onclick="alert(p7)">(Ver detalles)</span></td><td>Sustitución por máquina profesional Hoshizaki, superior a la actual. Garantiza suministro en picos de demanda en eventos, restauración y habitaciones. Fundamental para evitar interrupciones en el servicio y mantener altos estándares de calidad operativa.</td></tr>
+        <tr><td>Compactadora de cartón profesional</td><td>7.971 <span class="clickable" onclick="alert(p8)">(Ver detalles)</span></td><td>Proyecto con impacto directo en sostenibilidad y eficiencia. Mejora la gestión de residuos, reduce tiempos de manipulación y optimiza espacio. Refuerza nuestro compromiso medioambiental y genera impacto positivo en clientes y auditorías del grupo.</td></tr>
+        <tr class="highlight"><th>Total</th><th>107.002,31</th><th></th></tr>
+      </table>
+    </div>
+  </section>
+
+  <footer>
+    <p>Hard Rock Hotel Marbella - Dirección General</p>
+  </footer>
+
+  <script>
+    new Chart(document.getElementById('graficoP1'), {
+      type: 'doughnut',
+      data: { labels: ['Propuesta inicial (54%)','FF&E extraordinario (38%)','FF&E pendiente 2024 (8%)'], datasets: [{ data: [560446,392163,79215], backgroundColor: ['#3498db','#2ecc71','#f1c40f'] }] },
+      options: { responsive: true, plugins: { legend: { position: 'bottom' } } }
+    });
+
+    new Chart(document.getElementById('graficoP2'), {
+      type: 'doughnut',
+      data: { labels: ['Reparación y sellado de tejados','Sombrillas','CCTV','Cabaña Rock Spa','Bolas Luz'], datasets: [{ data: [40963,8792,7620,4146,2294], backgroundColor: ['#1abc9c','#9b59b6','#e67e22','#2980b9','#c0392b'] }] },
+      options: { responsive: true, plugins: { legend: { position: 'bottom' } } }
+    });
+
+    const p1 = 'Impermeabilización Noyane: 9.978,75 / Cambiar pladur por hidrófugo: 10.000 por pasillo';
+    const p2 = '(Pdte ppto)';
+    const p3 = 'Rack móvil 3 uds: 13.680,00 / Silla Chiavari 300 uds: 5.426,85 / Funda térmica: (pdte)';
+    const p4 = '8 altavoces empotrar: 1.312,75 / 24 altavoces superficie: 2.495,04 / 1 amplificador: 1.220,21 / 32 puntos cableado: 7.424,00 / Conexión y puesta en marcha: 704,00';
+    const p5 = 'Technogym Visio: 2.610,00 / Bench: 1.205,00 / Bike: 3.480,00 / Stream 24M: 135,00 / Bouquet 24M: 29,00';
+    const p6 = 'Caja fuerte Zenith: 184,00 / Sobre mesa 4 uds: 258,00 / Estructura mesa 4 uds: 330,00 / Archivador metálico 4 caj.: 1.008,00 / Silla Murillo 3 uds: 405,00 / Taburete polipiel 2 uds: 140,00 / Pedestal 1 ud: 204,75';
+    const p7 = 'Hoshizaki con depósito: 8.165,00';
+    const p8 = 'Bramidan: 7.971,00';
+  </script>
+</body>
+</html>
